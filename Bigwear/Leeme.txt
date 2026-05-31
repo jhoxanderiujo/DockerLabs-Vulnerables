@@ -1,0 +1,16 @@
+# DockerLabs-Vulnerables
+Resolución de maquinas con preubas de pentesting
+- Verificación de puertos abiertos con el comando en la terminal de NMAP verificando de forma sutil los 5000 paquetes de puertos que ejecuté observando donde estan las puertas de entradas.
+- Ejecución del BigWear con la consola sudo bash auto_deploy.sh bigwear.tar obteniendo la ip trabajada del puerto con NMAP
+- Acceso a la pagina de WordPress
+- Verificacion de codigo fuente y tipo de lenguaje trabajado en el laboratorio con Wappalyzer
+- Uso del comando wpscan --url "direccion" -e u,p, obteniendo versión de plugins
+- Busqueda en repositorios la vulnerabilidad del plugin en GitHub
+- Ejecución de plugin con el comando python3 nombre_del_script
+- Indexación del local storage con el hash obtenido en el script ejecutado
+- Acceso del WordPress con intalación de plugins como "File Manager"
+- Edición del index.php con el script de Reverse Shell Generator de php PentestMonkey
+- Escucha del servidor con el comando nc -lvpn "port"
+- Busqueda en los directorios de el laboratorio credenciales con comando de linux para navegación
+- Ingreso por la pagina web como administrador para logear las credenciales
+- Extracción de bases de datos
